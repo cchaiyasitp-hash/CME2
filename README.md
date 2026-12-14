@@ -12,7 +12,8 @@ Software for designing TPMS porous scaffolds and analysing their stiffness and s
 |---|---|
 | ติดตั้งครั้งแรก | `CME2_Setup_v1.1.0.zip` (รวม MATLAB Runtime R2023b, ประมาณ 1.3 GB) แตกไฟล์แล้วดับเบิลคลิก `Setup.exe` |
 | ใช้แท็บ Flow Analysis / Turbulence | `tpms-openfoam-v2012.tar.gz` (ประมาณ 850 MB) วางไว้ในโฟลเดอร์ `openfoam` ข้าง `Setup.exe` ก่อนติดตั้ง |
-| ติดตั้งแล้ว ต้องการอัปเดต | `TPMS_Scaffold_Designer.exe` (ประมาณ 40 MB) |
+| ติดตั้งรุ่น Lite (ไม่มีแท็บ Heat Transfer, Flow Analysis, Turbulence) | `CME2_Lite_Setup_v1.1.0.zip` (ประมาณ 1.3 GB) แตกไฟล์แล้วดับเบิลคลิกตัวติดตั้งข้างใน ไม่ต้องใช้ OpenFOAM |
+| ติดตั้งแล้ว ต้องการอัปเดต | `TPMS_Scaffold_Designer.exe` หรือ `TPMS_Scaffold_Designer_Lite.exe` สำหรับรุ่น Lite (ประมาณ 40 MB) |
 | คู่มือการใช้งาน | `CME2_Manual_TH.pdf` |
 
 GitHub รับไฟล์ได้ไม่เกิน 2 GB ต่อไฟล์ ตัวติดตั้งและ OpenFOAM จึงแยกเป็น 2 ไฟล์ หากไม่ได้ดาวน์โหลด OpenFOAM ตอนท้ายการติดตั้งจะขึ้นข้อความว่าไม่พบไฟล์ OpenFOAM ซึ่งไม่มีผลกับแท็บอื่น โปรแกรมติดตั้งเสร็จแล้วและใช้งานได้ตามปกติ
@@ -24,6 +25,8 @@ GitHub รับไฟล์ได้ไม่เกิน 2 GB ต่อไฟ�
 ```
 C:\Program Files\TPMS_Scaffold_Designer\application\
 ```
+
+รุ่น Lite ใช้ `TPMS_Scaffold_Designer_Lite.exe` วางทับใน `C:\Program Files\TPMS_Scaffold_Designer_Lite\application\`
 
 Windows จะขอสิทธิ์ผู้ดูแลระบบตอนวางทับ ไม่ต้องติดตั้ง MATLAB Runtime ใหม่ ยกเว้นในบันทึกของเวอร์ชันนั้นระบุว่าต้องติดตั้งใหม่ทั้งหมด
 
@@ -39,5 +42,6 @@ The app tells you at start-up when a newer version exists. Download `TPMS_Scaffo
 - หน่วยความจำ 8 GB ขั้นต่ำ แนะนำ 16 GB ขึ้นไป ตามขนาดของแบบจำลอง
 - พื้นที่ว่างประมาณ 4 GB (และอีกประมาณ 4 GB หากติดตั้ง OpenFOAM สำหรับแท็บ Flow Analysis)
 
+## อ้างอิง / Citation
 
-ภาควิชาวิศวกรรมเครื่องกล คณะวิศวกรรมศาสตร์ มหาวิทยาลัยธรรมศาสตร์
+CME² — TPMS Scaffold Designer. ซอฟต์แวร์การออกแบบและวิเคราะห์ความแข็งแรงของโครงร่างพรุน. ภาควิชาวิศวกรรมเครื่องกล คณะวิศวกรรมศาสตร์ มหาวิทยาลัยธรรมศาสตร์. https://github.com/cchaiyasitp-hash/CME2
